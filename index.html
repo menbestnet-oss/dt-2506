@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>С Днём Рождения, Диана 🤍</title>
+<style>
+  :root{
+    --ink:#0e0d18; --ink2:#16142a; --card:rgba(255,255,255,.05);
+    --line:rgba(255,255,255,.12); --txt:#f3efe6; --mut:#b8b2c8;
+    --gold:#e9b949; --gold2:#f6d77a; --rose:#e98aa8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--ink);color:var(--txt);
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body{background:
+    radial-gradient(1200px 600px at 50% -10%, #2a2350 0%, transparent 60%),
+    radial-gradient(900px 500px at 90% 10%, #3a1f3a 0%, transparent 55%),
+    var(--ink)}
+  #fx{position:fixed;inset:0;pointer-events:none;z-index:50}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;
+    align-items:center;text-align:center;position:relative;padding:60px 0}
+  .kick{letter-spacing:.32em;text-transform:uppercase;font-size:13px;color:var(--gold2);
+    font-weight:600;margin-bottom:22px;opacity:0;animation:up .9s .1s forwards}
+  .name{font-size:clamp(44px,11vw,96px);line-height:1.02;font-weight:800;
+    background:linear-gradient(180deg,#fff 0%,var(--gold2) 60%,var(--gold) 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    opacity:0;animation:up 1s .25s forwards}
+  .tag{margin-top:20px;font-size:clamp(17px,3.4vw,23px);color:var(--mut);max-width:520px;
+    opacity:0;animation:up 1s .45s forwards}
+  .scroll{margin-top:46px;font-size:13px;color:var(--mut);letter-spacing:.1em;
+    opacity:0;animation:up 1s .9s forwards}
+  .scroll span{display:block;margin-top:8px;font-size:22px;animation:bob 1.8s infinite}
+  section{padding:74px 0}
+  .eyebrow{color:var(--gold2);font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+    font-weight:600;margin-bottom:10px}
+  h2{font-size:clamp(26px,5vw,38px);font-weight:800;line-height:1.1;margin-bottom:8px}
+  .lead{color:var(--mut);font-size:17px;max-width:560px;line-height:1.6}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 16px;text-align:center}
+  .stat b{display:block;font-size:clamp(30px,6vw,44px);font-weight:800;color:var(--gold2);line-height:1}
+  .stat small{display:block;margin-top:10px;color:var(--mut);font-size:13px;letter-spacing:.02em}
+  .quotes{display:grid;gap:16px;margin-top:30px}
+  .q{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);
+    border-radius:16px;padding:22px 24px}
+  .q p{font-size:clamp(19px,3.6vw,25px);font-weight:600;line-height:1.4}
+  .q cite{display:block;margin-top:12px;color:var(--mut);font-style:normal;font-size:14px}
+  .pts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+  .pt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .pt .ic{font-size:24px;margin-bottom:10px}
+  .pt h3{font-size:17px;font-weight:700;margin-bottom:6px}
+  .pt p{color:var(--mut);font-size:15px;line-height:1.5}
+  .claude{margin-top:30px;background:linear-gradient(135deg,rgba(233,185,73,.12),rgba(233,138,168,.10));
+    border:1px solid var(--line);border-radius:20px;padding:32px 28px;text-align:center}
+  .claude .badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--gold2);
+    border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:16px;letter-spacing:.04em}
+  .claude p{font-size:clamp(20px,4vw,28px);font-weight:700;line-height:1.35;max-width:560px;margin:0 auto}
+  .final{text-align:center;padding:90px 0 110px}
+  .final .big{font-size:clamp(40px,9vw,78px);font-weight:800;line-height:1.05;
+    background:linear-gradient(180deg,#fff,var(--gold2));-webkit-background-clip:text;
+    background-clip:text;color:transparent}
+  .final .sub{margin-top:18px;font-size:clamp(18px,3.6vw,24px);color:var(--mut)}
+  .btn{margin-top:34px;border:none;cursor:pointer;font-weight:700;font-size:17px;
+    color:#1a1408;padding:16px 34px;border-radius:999px;
+    background:linear-gradient(180deg,var(--gold2),var(--gold));
+    box-shadow:0 8px 30px rgba(233,185,73,.35);transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .sign{margin-top:40px;color:var(--mut);font-size:14px}
+  .reveal{opacity:0;transform:translateY(24px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @keyframes up{to{opacity:1;transform:none}from{opacity:0;transform:translateY(22px)}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+  @media(max-width:560px){.stats{grid-template-columns:1fr;gap:10px}.pts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kick">25 июня · с днём рождения</div>
+    <h1 class="name">Диана<br>Тагирова</h1>
+    <p class="tag">Человек, на котором тише всех и крепче всех держится отдел</p>
+    <div class="scroll">листай вниз<span>↓</span></div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap reveal">
+    <div class="eyebrow">по-честному, в цифрах</div>
+    <h2>Мы вместе уже давно</h2>
+    <div class="stats">
+      <div class="stat"><b id="days">—</b><small>дней в команде<br>с 14 ноября 2023</small></div>
+      <div class="stat"><b>5 194</b><small>сообщения только<br>в личке с РОПом</small></div>
+      <div class="stat"><b>№1</b><small>самый давний<br>и доверенный человек</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <div class="eyebrow">это не дежурные слова</div>
+    <h2>Что про тебя знают все</h2>
+    <div class="quotes">
+      <div class="q"><p>«Ценю, что ты есть в команде»</p><cite>— Мансур, январь 2026</cite></div>
+      <div class="q"><p>«Я Вам доверяю. И с вами мы можем всё»</p><cite>— Мансур, декабрь 2025</cite></div>
+      <div class="q"><p>«Ты лучше всех можешь!»</p><cite>— Мансур, декабрь 2025</cite></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <div class="eyebrow">чем ты держишь нас</div>
+    <h2>Тихая суперсила Дианы</h2>
+    <div class="pts">
+      <div class="pt"><div class="ic">📋</div><h3>Регламенты, что работают</h3><p>Превращаешь хаос в систему, которую можно повторить.</p></div>
+      <div class="pt"><div class="ic">🧊</div><h3>Холодный ум в горячий момент</h3><p>Разборы кейсов, когда у всех уже кипит.</p></div>
+      <div class="pt"><div class="ic">🤝</div><h3>Подхватываешь без напоминаний</h3><p>Лиды, распределение, чужие косяки — молча и вовремя.</p></div>
+      <div class="pt"><div class="ic">📈</div><h3>Партнёр, а не исполнитель</h3><p>С тобой думаешь на равных, а не раздаёшь задачи.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <div class="claude">
+      <div class="badge">✦ сообщение от Оператора Claude</div>
+      <p>«Меня научили сотням профессий. Но быть Дианой — заботиться о команде так, как ты — я так и не смог.»</p>
+    </div>
+  </div>
+</section>
+
+<footer class="final">
+  <div class="wrap reveal">
+    <div class="big">Только вперёд 📈</div>
+    <div class="sub">С Днём Рождения, Диана 🤍</div>
+    <button class="btn" id="boom">Запустить салют 🎉</button>
+    <div class="sign">с теплом — твой отдел продаж и Мансур</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // live day counter
+  var start=new Date(2023,10,14);
+  var d=Math.floor((Date.now()-start)/86400000);
+  var el=document.getElementById('days'),cur=0,step=Math.max(1,Math.floor(d/60));
+  var t=setInterval(function(){cur+=step;if(cur>=d){cur=d;clearInterval(t)}el.textContent=cur},20);
+
+  // reveal on scroll
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(n){io.observe(n)});
+
+  // confetti
+  var c=document.getElementById('fx'),x=c.getContext('2d'),P=[];
+  function size(){c.width=innerWidth;c.height=innerHeight}size();addEventListener('resize',size);
+  var cols=['#e9b949','#f6d77a','#e98aa8','#ffffff','#8f7be0','#5dcaa5'];
+  function burst(n){for(var i=0;i<n;i++)P.push({x:Math.random()*c.width,y:-20-Math.random()*c.height*.3,
+    vx:(Math.random()-.5)*4,vy:2+Math.random()*4,s:5+Math.random()*7,
+    col:cols[i%cols.length],a:Math.random()*6,va:(Math.random()-.5)*.3})}
+  function loop(){x.clearRect(0,0,c.width,c.height);
+    for(var i=P.length-1;i>=0;i--){var p=P[i];p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.a+=p.va;
+      x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.col;
+      x.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);x.restore();
+      if(p.y>c.height+30)P.splice(i,1)}
+    requestAnimationFrame(loop)}
+  loop();
+  setTimeout(function(){burst(140)},600);
+  document.getElementById('boom').onclick=function(){burst(220)};
+})();
+</script>
+</body>
+</html>
